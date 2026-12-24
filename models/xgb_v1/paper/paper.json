@@ -1,8 +1,8 @@
 {
  "started": "2026-10-12",
- "as_of": "2026-12-23",
- "generated": "2026-12-23 23:33 IST",
- "market_days": 49,
+ "as_of": "2026-12-24",
+ "generated": "2026-12-24 23:23 IST",
+ "market_days": 51,
  "rules": [
   "Virtual money only. No real order is placed and nothing here can reach a broker.",
   "Scores are the ones published each evening; a decision after the close of day D is traded at the open of day D+1.",
@@ -20,11 +20,11 @@
    "about": "Best 10 stocks by AI score, changed every 5 trading days. This is the strategy that was backtested.",
    "changes_every_days": 5,
    "start_capital": 100000.0,
-   "value": 87983.13,
-   "return_pct": -12.02,
+   "value": 87364.63,
+   "return_pct": -12.64,
    "cash": 21207.43,
-   "invested_pct": 75.9,
-   "max_drawdown_pct": -12.37,
+   "invested_pct": 75.7,
+   "max_drawdown_pct": -12.98,
    "closed_trades": 27,
    "winning_trades": 8,
    "realised_profit": -10245.47,
@@ -36,85 +36,97 @@
      "shares": 8,
      "buy_date": "2026-12-18",
      "buy_price": 1115.56,
-     "last_price": 1054.5,
-     "value": 8436.0,
-     "pnl": -509.59,
-     "return_pct": -5.7
+     "last_price": 1072.2,
+     "value": 8577.6,
+     "pnl": -367.99,
+     "return_pct": -4.11
     },
     {
      "symbol": "LODHA",
      "shares": 7,
      "buy_date": "2026-12-04",
      "buy_price": 1245.02,
-     "last_price": 1248.0,
-     "value": 8736.0,
-     "pnl": 0.21,
-     "return_pct": 0.0
+     "last_price": 1187.0,
+     "value": 8309.0,
+     "pnl": -426.79,
+     "return_pct": -4.89
     },
     {
      "symbol": "MOTILALOFS",
      "shares": 6,
      "buy_date": "2026-12-18",
      "buy_price": 1292.65,
-     "last_price": 1306.9,
-     "value": 7841.4,
-     "pnl": 67.16,
-     "return_pct": 0.86
+     "last_price": 1289.4,
+     "value": 7736.4,
+     "pnl": -37.84,
+     "return_pct": -0.49
     },
     {
      "symbol": "PATANJALI",
      "shares": 28,
      "buy_date": "2026-12-18",
      "buy_price": 313.16,
-     "last_price": 296.6,
-     "value": 8304.8,
-     "pnl": -484.34,
-     "return_pct": -5.51
+     "last_price": 297.35,
+     "value": 8325.8,
+     "pnl": -463.34,
+     "return_pct": -5.27
     },
     {
      "symbol": "PIIND",
      "shares": 6,
      "buy_date": "2026-12-18",
      "buy_price": 1340.37,
-     "last_price": 1293.7,
-     "value": 7762.2,
-     "pnl": -299.06,
-     "return_pct": -3.71
+     "last_price": 1278.0,
+     "value": 7668.0,
+     "pnl": -393.26,
+     "return_pct": -4.88
     },
     {
      "symbol": "POLICYBZR",
      "shares": 7,
      "buy_date": "2026-12-18",
      "buy_price": 1210.61,
-     "last_price": 1207.0,
-     "value": 8449.0,
-     "pnl": -45.3,
-     "return_pct": -0.53
+     "last_price": 1226.6,
+     "value": 8586.2,
+     "pnl": 91.9,
+     "return_pct": 1.08
     },
     {
      "symbol": "PRESTIGE",
      "shares": 5,
      "buy_date": "2026-12-04",
      "buy_price": 1774.89,
-     "last_price": 1677.4,
-     "value": 8387.0,
-     "pnl": -508.44,
-     "return_pct": -5.72
+     "last_price": 1655.7,
+     "value": 8278.5,
+     "pnl": -616.94,
+     "return_pct": -6.94
     },
     {
      "symbol": "SUPREMEIND",
      "shares": 3,
      "buy_date": "2026-12-18",
      "buy_price": 2943.47,
-     "last_price": 2953.1,
-     "value": 8859.3,
-     "pnl": 7.98,
-     "return_pct": 0.09
+     "last_price": 2891.9,
+     "value": 8675.7,
+     "pnl": -175.62,
+     "return_pct": -1.98
     }
    ],
    "orders_for_next_open": {
-    "buy": [],
-    "sell": {}
+    "buy": [
+     "PAYTM",
+     "PREMIERENE",
+     "MCX",
+     "APARINDS",
+     "MAHABANK",
+     "POWERINDIA"
+    ],
+    "sell": {
+     "PRESTIGE": "rebalance",
+     "MOTILALOFS": "rebalance",
+     "POLICYBZR": "rebalance",
+     "SUPREMEIND": "rebalance"
+    }
    },
    "risk_events": [],
    "paused": null,
@@ -644,6 +656,10 @@
     [
      "2026-12-23",
      87983.13
+    ],
+    [
+     "2026-12-24",
+     87364.63
     ]
    ]
   },
@@ -653,10 +669,10 @@
    "about": "Best 10 stocks by AI score, changed every 20 trading days: far fewer trades and charges.",
    "changes_every_days": 20,
    "start_capital": 100000.0,
-   "value": 96922.49,
-   "return_pct": -3.08,
+   "value": 96505.69,
+   "return_pct": -3.49,
    "cash": 47753.64,
-   "invested_pct": 50.7,
+   "invested_pct": 50.5,
    "max_drawdown_pct": -5.56,
    "closed_trades": 4,
    "winning_trades": 0,
@@ -669,55 +685,57 @@
      "shares": 30,
      "buy_date": "2026-10-13",
      "buy_price": 329.56,
-     "last_price": 341.5,
-     "value": 10245.0,
-     "pnl": 334.65,
-     "return_pct": 3.38
+     "last_price": 341.1,
+     "value": 10233.0,
+     "pnl": 322.65,
+     "return_pct": 3.26
     },
     {
      "symbol": "JUBLFOOD",
      "shares": 23,
      "buy_date": "2026-10-13",
      "buy_price": 420.46,
-     "last_price": 417.45,
-     "value": 9601.35,
-     "pnl": -92.13,
-     "return_pct": -0.95
+     "last_price": 412.45,
+     "value": 9486.35,
+     "pnl": -207.13,
+     "return_pct": -2.14
     },
     {
      "symbol": "MAXHEALTH",
      "shares": 11,
      "buy_date": "2026-10-13",
      "buy_price": 860.43,
-     "last_price": 1109.0,
-     "value": 12199.0,
-     "pnl": 2711.86,
-     "return_pct": 28.58
+     "last_price": 1095.2,
+     "value": 12047.2,
+     "pnl": 2560.06,
+     "return_pct": 26.98
     },
     {
      "symbol": "NATIONALUM",
      "shares": 31,
      "buy_date": "2026-10-13",
      "buy_price": 314.16,
-     "last_price": 292.5,
-     "value": 9067.5,
-     "pnl": -554.92,
-     "return_pct": -5.68
+     "last_price": 291.7,
+     "value": 9042.7,
+     "pnl": -579.72,
+     "return_pct": -5.94
     },
     {
      "symbol": "TIINDIA",
      "shares": 4,
      "buy_date": "2026-10-13",
      "buy_price": 2221.11,
-     "last_price": 2014.0,
-     "value": 8056.0,
-     "pnl": -849.47,
-     "return_pct": -9.54
+     "last_price": 1985.7,
+     "value": 7942.8,
+     "pnl": -962.67,
+     "return_pct": -10.81
     }
    ],
    "orders_for_next_open": {
     "buy": [],
-    "sell": {}
+    "sell": {
+     "TIINDIA": "stop_loss"
+    }
    },
    "risk_events": [],
    "paused": null,
@@ -971,6 +989,10 @@
     [
      "2026-12-23",
      96922.49
+    ],
+    [
+     "2026-12-24",
+     96505.69
     ]
    ]
   },
@@ -980,11 +1002,11 @@
    "about": "The weekly AI strategy with Rs 25,000, to show what fixed charges do to small amounts.",
    "changes_every_days": 5,
    "start_capital": 25000.0,
-   "value": 21773.72,
-   "return_pct": -12.91,
+   "value": 21700.37,
+   "return_pct": -13.2,
    "cash": 11910.02,
-   "invested_pct": 45.3,
-   "max_drawdown_pct": -13.14,
+   "invested_pct": 45.1,
+   "max_drawdown_pct": -13.43,
    "closed_trades": 24,
    "winning_trades": 7,
    "realised_profit": -2865.43,
@@ -996,75 +1018,86 @@
      "shares": 1,
      "buy_date": "2026-12-18",
      "buy_price": 1115.56,
-     "last_price": 1054.5,
-     "value": 1054.5,
-     "pnl": -68.28,
-     "return_pct": -6.08
+     "last_price": 1072.2,
+     "value": 1072.2,
+     "pnl": -50.58,
+     "return_pct": -4.51
     },
     {
      "symbol": "LODHA",
      "shares": 1,
      "buy_date": "2026-12-04",
      "buy_price": 1245.02,
-     "last_price": 1248.0,
-     "value": 1248.0,
-     "pnl": -4.4,
-     "return_pct": -0.35
+     "last_price": 1187.0,
+     "value": 1187.0,
+     "pnl": -65.4,
+     "return_pct": -5.22
     },
     {
      "symbol": "MOTILALOFS",
      "shares": 1,
      "buy_date": "2026-12-18",
      "buy_price": 1292.65,
-     "last_price": 1306.9,
-     "value": 1306.9,
-     "pnl": 6.82,
-     "return_pct": 0.52
+     "last_price": 1289.4,
+     "value": 1289.4,
+     "pnl": -10.68,
+     "return_pct": -0.82
     },
     {
      "symbol": "PATANJALI",
      "shares": 7,
      "buy_date": "2026-12-18",
      "buy_price": 313.16,
-     "last_price": 296.6,
-     "value": 2076.2,
-     "pnl": -124.4,
-     "return_pct": -5.65
+     "last_price": 297.35,
+     "value": 2081.45,
+     "pnl": -119.15,
+     "return_pct": -5.41
     },
     {
      "symbol": "PIIND",
      "shares": 1,
      "buy_date": "2026-12-18",
      "buy_price": 1340.37,
-     "last_price": 1293.7,
-     "value": 1293.7,
-     "pnl": -54.16,
-     "return_pct": -4.02
+     "last_price": 1278.0,
+     "value": 1278.0,
+     "pnl": -69.86,
+     "return_pct": -5.18
     },
     {
      "symbol": "POLICYBZR",
      "shares": 1,
      "buy_date": "2026-12-18",
      "buy_price": 1210.61,
-     "last_price": 1207.0,
-     "value": 1207.0,
-     "pnl": -10.94,
-     "return_pct": -0.9
+     "last_price": 1226.6,
+     "value": 1226.6,
+     "pnl": 8.66,
+     "return_pct": 0.71
     },
     {
      "symbol": "PRESTIGE",
      "shares": 1,
      "buy_date": "2026-12-04",
      "buy_price": 1774.89,
-     "last_price": 1677.4,
-     "value": 1677.4,
-     "pnl": -105.49,
-     "return_pct": -5.92
+     "last_price": 1655.7,
+     "value": 1655.7,
+     "pnl": -127.19,
+     "return_pct": -7.13
     }
    ],
    "orders_for_next_open": {
-    "buy": [],
-    "sell": {}
+    "buy": [
+     "PAYTM",
+     "PREMIERENE",
+     "MCX",
+     "APARINDS",
+     "MAHABANK",
+     "POWERINDIA"
+    ],
+    "sell": {
+     "PRESTIGE": "rebalance",
+     "MOTILALOFS": "rebalance",
+     "POLICYBZR": "rebalance"
+    }
    },
    "risk_events": [],
    "paused": null,
@@ -1558,6 +1591,10 @@
     [
      "2026-12-23",
      21773.72
+    ],
+    [
+     "2026-12-24",
+     21700.37
     ]
    ]
   },
@@ -1567,10 +1604,10 @@
    "about": "Best 10 stocks by the website's RSI / MACD / EMA rule score, changed every 5 trading days.",
    "changes_every_days": 5,
    "start_capital": 100000.0,
-   "value": 110141.47,
-   "return_pct": 10.14,
+   "value": 109284.52,
+   "return_pct": 9.28,
    "cash": 7093.82,
-   "invested_pct": 93.6,
+   "invested_pct": 93.5,
    "max_drawdown_pct": -2.55,
    "closed_trades": 29,
    "winning_trades": 18,
@@ -1583,105 +1620,119 @@
      "shares": 5,
      "buy_date": "2026-12-18",
      "buy_price": 1930.96,
-     "last_price": 1893.5,
-     "value": 9467.5,
-     "pnl": -210.18,
-     "return_pct": -2.17
+     "last_price": 1840.9,
+     "value": 9204.5,
+     "pnl": -473.18,
+     "return_pct": -4.89
     },
     {
      "symbol": "BHEL",
      "shares": 24,
      "buy_date": "2026-12-04",
      "buy_price": 445.62,
-     "last_price": 452.5,
-     "value": 10860.0,
-     "pnl": 139.74,
-     "return_pct": 1.3
+     "last_price": 451.6,
+     "value": 10838.4,
+     "pnl": 118.14,
+     "return_pct": 1.1
     },
     {
      "symbol": "CIPLA",
      "shares": 7,
      "buy_date": "2026-12-18",
      "buy_price": 1521.26,
-     "last_price": 1564.5,
-     "value": 10951.5,
-     "pnl": 277.47,
-     "return_pct": 2.6
+     "last_price": 1536.6,
+     "value": 10756.2,
+     "pnl": 82.17,
+     "return_pct": 0.77
     },
     {
      "symbol": "COFORGE",
      "shares": 4,
      "buy_date": "2026-12-18",
      "buy_price": 2281.14,
-     "last_price": 2288.0,
-     "value": 9152.0,
-     "pnl": 5.84,
-     "return_pct": 0.06
+     "last_price": 2180.0,
+     "value": 8720.0,
+     "pnl": -426.16,
+     "return_pct": -4.66
     },
     {
      "symbol": "HAL",
      "shares": 2,
      "buy_date": "2026-12-18",
      "buy_price": 5425.71,
-     "last_price": 5727.0,
-     "value": 11454.0,
-     "pnl": 576.89,
-     "return_pct": 5.3
+     "last_price": 5678.0,
+     "value": 11356.0,
+     "pnl": 478.89,
+     "return_pct": 4.4
     },
     {
      "symbol": "INDUSINDBK",
      "shares": 11,
      "buy_date": "2026-12-18",
      "buy_price": 986.14,
-     "last_price": 993.35,
-     "value": 10926.85,
-     "pnl": 53.6,
-     "return_pct": 0.49
+     "last_price": 1015.2,
+     "value": 11167.2,
+     "pnl": 293.95,
+     "return_pct": 2.7
     },
     {
      "symbol": "LICI",
      "shares": 26,
      "buy_date": "2026-12-18",
      "buy_price": 414.11,
-     "last_price": 404.5,
-     "value": 10517.0,
-     "pnl": -275.27,
-     "return_pct": -2.55
+     "last_price": 401.5,
+     "value": 10439.0,
+     "pnl": -353.27,
+     "return_pct": -3.27
     },
     {
      "symbol": "LT",
      "shares": 2,
      "buy_date": "2026-12-18",
      "buy_price": 4332.16,
-     "last_price": 4285.4,
-     "value": 8570.8,
-     "pnl": -114.04,
-     "return_pct": -1.31
+     "last_price": 4220.0,
+     "value": 8440.0,
+     "pnl": -244.84,
+     "return_pct": -2.82
     },
     {
      "symbol": "POLICYBZR",
      "shares": 9,
      "buy_date": "2026-12-18",
      "buy_price": 1210.61,
-     "last_price": 1207.0,
-     "value": 10863.0,
-     "pnl": -58.24,
-     "return_pct": -0.53
+     "last_price": 1226.6,
+     "value": 11039.4,
+     "pnl": 118.16,
+     "return_pct": 1.08
     },
     {
      "symbol": "TORNTPHARM",
      "shares": 2,
      "buy_date": "2026-12-18",
      "buy_price": 5218.61,
-     "last_price": 5142.5,
-     "value": 10285.0,
-     "pnl": -176.93,
-     "return_pct": -1.69
+     "last_price": 5115.0,
+     "value": 10230.0,
+     "pnl": -231.93,
+     "return_pct": -2.22
     }
    ],
    "orders_for_next_open": {
-    "buy": [],
-    "sell": {}
+    "buy": [
+     "BSE",
+     "LAURUSLABS",
+     "SUNPHARMA",
+     "BOSCHLTD",
+     "EXIDEIND",
+     "TITAN"
+    ],
+    "sell": {
+     "COFORGE": "rebalance",
+     "LT": "rebalance",
+     "LICI": "rebalance",
+     "POLICYBZR": "rebalance",
+     "BHARATFORG": "rebalance",
+     "TORNTPHARM": "rebalance"
+    }
    },
    "risk_events": [],
    "paused": null,
@@ -2235,6 +2286,10 @@
     [
      "2026-12-23",
      110141.47
+    ],
+    [
+     "2026-12-24",
+     109284.52
     ]
    ]
   },
@@ -2244,10 +2299,10 @@
    "about": "10 random eligible stocks, changed every 5 trading days: what luck gives with the same charges.",
    "changes_every_days": 5,
    "start_capital": 100000.0,
-   "value": 98468.11,
-   "return_pct": -1.53,
+   "value": 97769.52,
+   "return_pct": -2.23,
    "cash": 7715.94,
-   "invested_pct": 92.2,
+   "invested_pct": 92.1,
    "max_drawdown_pct": -6.68,
    "closed_trades": 37,
    "winning_trades": 13,
@@ -2260,105 +2315,127 @@
      "shares": 3,
      "buy_date": "2026-12-18",
      "buy_price": 2548.97,
-     "last_price": 2515.0,
-     "value": 7545.0,
-     "pnl": -120.02,
-     "return_pct": -1.57
+     "last_price": 2470.0,
+     "value": 7410.0,
+     "pnl": -255.02,
+     "return_pct": -3.33
     },
     {
      "symbol": "CGPOWER",
      "shares": 12,
      "buy_date": "2026-12-18",
      "buy_price": 820.01,
-     "last_price": 790.0,
-     "value": 9480.0,
-     "pnl": -383.41,
-     "return_pct": -3.89
+     "last_price": 777.9,
+     "value": 9334.8,
+     "pnl": -528.61,
+     "return_pct": -5.36
     },
     {
      "symbol": "GRASIM",
      "shares": 3,
      "buy_date": "2026-12-18",
      "buy_price": 3123.56,
-     "last_price": 3103.0,
-     "value": 9309.0,
-     "pnl": -83.87,
-     "return_pct": -0.89
+     "last_price": 3123.4,
+     "value": 9370.2,
+     "pnl": -22.67,
+     "return_pct": -0.24
     },
     {
      "symbol": "HDFCLIFE",
      "shares": 16,
      "buy_date": "2026-12-18",
      "buy_price": 604.5,
-     "last_price": 587.3,
-     "value": 9396.8,
-     "pnl": -298.13,
-     "return_pct": -3.08
+     "last_price": 583.15,
+     "value": 9330.4,
+     "pnl": -364.53,
+     "return_pct": -3.76
     },
     {
      "symbol": "HINDCOPPER",
      "shares": 25,
      "buy_date": "2026-12-18",
      "buy_price": 388.19,
-     "last_price": 378.2,
-     "value": 9455.0,
-     "pnl": -272.83,
-     "return_pct": -2.8
+     "last_price": 377.5,
+     "value": 9437.5,
+     "pnl": -290.33,
+     "return_pct": -2.98
     },
     {
      "symbol": "JSWSTEEL",
      "shares": 7,
      "buy_date": "2026-12-04",
      "buy_price": 1317.76,
-     "last_price": 1307.2,
-     "value": 9150.4,
-     "pnl": -95.75,
-     "return_pct": -1.04
+     "last_price": 1309.4,
+     "value": 9165.8,
+     "pnl": -80.35,
+     "return_pct": -0.87
     },
     {
      "symbol": "LICI",
      "shares": 24,
      "buy_date": "2026-12-18",
      "buy_price": 414.11,
-     "last_price": 404.5,
-     "value": 9708.0,
-     "pnl": -254.1,
-     "return_pct": -2.55
+     "last_price": 401.5,
+     "value": 9636.0,
+     "pnl": -326.1,
+     "return_pct": -3.27
     },
     {
      "symbol": "MCX",
      "shares": 2,
      "buy_date": "2026-12-18",
      "buy_price": 4055.03,
-     "last_price": 3995.0,
-     "value": 7990.0,
-     "pnl": -139.25,
-     "return_pct": -1.71
+     "last_price": 3940.0,
+     "value": 7880.0,
+     "pnl": -249.25,
+     "return_pct": -3.07
     },
     {
      "symbol": "NHPC",
      "shares": 131,
      "buy_date": "2026-12-18",
      "buy_price": 76.24,
-     "last_price": 77.07,
-     "value": 10096.17,
-     "pnl": 85.34,
-     "return_pct": 0.85
+     "last_price": 76.48,
+     "value": 10018.88,
+     "pnl": 8.05,
+     "return_pct": 0.08
     },
     {
      "symbol": "RADICO",
      "shares": 2,
      "buy_date": "2026-12-18",
      "buy_price": 4407.2,
-     "last_price": 4310.9,
-     "value": 8621.8,
-     "pnl": -213.47,
-     "return_pct": -2.42
+     "last_price": 4235.0,
+     "value": 8470.0,
+     "pnl": -365.27,
+     "return_pct": -4.13
     }
    ],
    "orders_for_next_open": {
-    "buy": [],
-    "sell": {}
+    "buy": [
+     "TATAPOWER",
+     "MPHASIS",
+     "WIPRO",
+     "CUMMINSIND",
+     "ADANIGREEN",
+     "NYKAA",
+     "HDFCAMC",
+     "TATACOMM",
+     "HAVELLS",
+     "BSE"
+    ],
+    "sell": {
+     "JSWSTEEL": "rebalance",
+     "CGPOWER": "rebalance",
+     "RADICO": "rebalance",
+     "HINDCOPPER": "rebalance",
+     "HDFCLIFE": "rebalance",
+     "LICI": "rebalance",
+     "NHPC": "rebalance",
+     "MCX": "rebalance",
+     "GRASIM": "rebalance",
+     "ASIANPAINT": "rebalance"
+    }
    },
    "risk_events": [],
    "paused": null,
@@ -3008,6 +3085,10 @@
     [
      "2026-12-23",
      98468.11
+    ],
+    [
+     "2026-12-24",
+     97769.52
     ]
    ]
   }
@@ -3016,8 +3097,8 @@
   {
    "id": "nifty",
    "name": "NIFTY 50 (no trading, no costs)",
-   "return_pct": 14.14,
-   "max_drawdown_pct": -2.39,
+   "return_pct": 13.04,
+   "max_drawdown_pct": -3.33,
    "equity": [
     [
      "2026-10-12",
@@ -3212,15 +3293,23 @@
      114305.55
     ],
     [
+     "2026-12-22",
+     113870.24
+    ],
+    [
      "2026-12-23",
      114142.11
+    ],
+    [
+     "2026-12-24",
+     113043.89
     ]
    ]
   },
   {
    "id": "average",
    "name": "Average of all covered stocks (no trading, no costs)",
-   "return_pct": 5.34,
+   "return_pct": 4.4,
    "max_drawdown_pct": -4.76,
    "equity": [
     [
@@ -3422,16 +3511,20 @@
     [
      "2026-12-23",
      105338.12
+    ],
+    [
+     "2026-12-24",
+     104397.81
     ]
    ]
   }
  ],
  "monitoring": {
-  "days_judged": 19,
+  "days_judged": 20,
   "average": {
-   "winner_rate_top10pct": 0.2436,
-   "excess_5d": -0.0103,
-   "rank_ic": -0.0782
+   "winner_rate_top10pct": 0.2446,
+   "excess_5d": -0.0106,
+   "rank_ic": -0.0735
   },
   "days": [
    {
@@ -3566,6 +3659,13 @@
     "winner_rate_top10pct": 0.3158,
     "excess_5d": 0.00034,
     "rank_ic": -0.0237
+   },
+   {
+    "date": "2026-12-15",
+    "stocks": 186,
+    "winner_rate_top10pct": 0.2632,
+    "excess_5d": -0.01674,
+    "rank_ic": 0.0168
    }
   ],
   "expected_from_tests": {
@@ -3576,7 +3676,7 @@
   "note": "Each published day is judged once its 5 trading days are over. A few days prove nothing: weeks of results are needed before the averages mean anything."
  },
  "health": {
-  "prediction_days": 24,
+  "prediction_days": 25,
   "missing_prediction_days": [
    "2026-11-02",
    "2026-11-03",
